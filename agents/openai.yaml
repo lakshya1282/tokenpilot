@@ -1,0 +1,14 @@
+interface:
+  display_name: TokenPilot
+  short_description: Plan coding tasks around quota and verify token savings
+  default_prompt: Use $token-pilot to implement and test this change in Eco mode and
+    report measured usage.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
