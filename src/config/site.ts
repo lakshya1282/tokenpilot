@@ -1,5 +1,5 @@
 const owner = process.env.NEXT_PUBLIC_GITHUB_OWNER || "lakshya1282";
-const repository = process.env.NEXT_PUBLIC_GITHUB_REPO || "token-pilot";
+const repository = process.env.NEXT_PUBLIC_GITHUB_REPO || "tokenpilot";
 const repoUrl = `https://github.com/${owner}/${repository}`;
 const installPath = ".agents/skills/token-pilot";
 
