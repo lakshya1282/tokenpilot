@@ -1,0 +1,49 @@
+@import "tailwindcss";
+:root{color-scheme:dark;--mono:var(--font-geist-mono),monospace;--lime:#a3e635;--muted:#9399a3;--line:#23262d;--bg:#08090b;--panel:#0d0f12}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:var(--font-geist-sans),Arial,sans-serif;color:#f5f7fa;padding-top:88px;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:#a3e63555;color:white}
+button,summary{cursor:pointer}
+a,button{transition:color .18s,background-color .18s,border-color .18s,transform .18s}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.wrap{width:min(90%,1240px);margin-inline:auto}
+.section{padding:112px 0;border-top:1px solid var(--line)}
+h1,h2,h3{font-weight:520;text-wrap:balance}
+h2{font-size:clamp(36px,4.15vw,60px);letter-spacing:-.055em;line-height:1.08}
+.eyebrow{font:500 12px/1.5 var(--mono);color:var(--lime);text-transform:uppercase;letter-spacing:.09em;margin-bottom:20px}
+.btn,.brand,.topbar,.topbar nav,.topActions,.ghLink,footer.wrap,footer nav,.actions{display:flex;align-items:center}
+.btn{display:inline-flex;justify-content:center;gap:10px;font-size:15px;font-weight:550;letter-spacing:-.02em;min-height:48px;padding:0 21px;border-radius:9px;border:1px solid transparent;white-space:nowrap}
+.btn.primary{background:var(--lime);color:#101606;box-shadow:inset 0 1px #ffffff50}
+.btn.primary:hover{background:#b6f456;transform:translateY(-2px)}
+.btn.secondary{background:linear-gradient(#191b1f,#101215);border-color:#303339;box-shadow:inset 0 1px #ffffff08}
+.btn.secondary:hover{border-color:#62676f;transform:translateY(-2px)}
+.skip{position:fixed;z-index:200;left:8px;top:-80px;background:black;padding:12px}.skip:focus{top:10px}
+.topbar{position:fixed;z-index:80;inset:18px 0 auto;padding:0 17px 0 24px;height:66px;border-radius:15px;border:1px solid #2a2c31;background:#0d0f12e8;backdrop-filter:blur(20px);justify-content:space-between}
+.brand{font-size:22px;letter-spacing:-.055em;gap:9px;font-weight:635;line-height:1}
+.brand svg{color:var(--lime)}
+.topbar nav{gap:clamp(20px,2.4vw,40px);font-size:14px;letter-spacing:-.015em;color:#adb1bb;font-weight:470}
+.topbar nav a[aria-current],.topbar nav a:hover,footer a:hover{color:white}
+.topbar nav a[aria-current]{position:relative}
+.topbar nav a[aria-current]::before{content:'';position:absolute;left:-11px;top:calc(50% - 2px);width:5px;height:5px;background:var(--lime);border-radius:50%}
+.topActions{order:2;gap:22px}.topbar .btn{font-size:14px;padding:0 15px;min-height:38px;border-radius:8px;gap:8px}
+.ghLink{gap:6px;font-size:13px}.ghLink:hover{color:var(--lime)}.menuBtn{display:none}
+.repoDialog{position:fixed;inset:0;margin:auto;background:#13161a;border:1px solid #393d45;border-radius:16px;width:min(430px,92%);padding:30px}
+.repoDialog::backdrop{background:#000a}.repoDialog h2{font-size:28px;margin:20px 0 12px}.repoDialog p{color:#bcc0c8;margin-bottom:24px;overflow-wrap:anywhere}.repoDialog button{position:absolute;right:20px;top:20px}
+footer.wrap{border-top:1px solid var(--line);padding:38px 0;flex-wrap:wrap;gap:28px;justify-content:space-between;color:var(--muted);font-size:14px}footer .brand{font-size:19px;color:white}footer nav{gap:20px;flex-wrap:wrap}
+.actions{gap:13px;flex-wrap:wrap}
+@media(max-width:950px){
+.topbar nav{display:none}.menuBtn{display:grid;place-items:center;width:32px;height:40px}
+.topbar nav.opened{display:grid;position:absolute;top:calc(100% + 8px);left:0;width:100%;border:1px solid #30343b;border-radius:14px;padding:14px 28px;background:#101215;gap:0;box-shadow:0 24px 50px #0008}.topbar nav a{padding:12px 0}
+.section{padding:76px 0}.topActions{gap:14px}
+}
+@media(max-width:580px){
+.topbar{padding:0 9px 0 13px;top:13px;height:58px;width:94%}.brand{font-size:18px;gap:5px}.brand svg{width:25px}.topbar .btn{font-size:12px;padding:0 10px;min-height:34px;gap:4px}.ghLink{display:none}.topActions{gap:7px}
+.btn{min-height:44px;padding:0 13px;font-size:14px;gap:7px}.actions{gap:9px}.section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@view-transition{navigation:auto}
+.mobileRepo{display:none}
+@media(max-width:580px){.mobileRepo{display:block}}
+@media(max-width:600px){.topbar{backdrop-filter:none;background:#0d0f12fa}}
+@media(max-width:355px){.topbar .btn svg{display:none}.topbar .btn{padding-inline:6px}}
+

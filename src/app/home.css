@@ -1,0 +1,6 @@
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:28px 0;margin:42px 0 20px;gap:24px;color:var(--muted);font-size:14px}
+.stats strong{display:block;color:white;font:500 24px var(--mono);margin-top:8px;overflow-wrap:anywhere}.community p,.faq p{color:#abb1bb}.community .actions{margin-top:28px}.community .actions a:hover,.faq a{color:var(--lime)}
+.faq{display:grid;grid-template-columns:39% 1fr;gap:7%}.faq details{border-bottom:1px solid var(--line)}.faq summary{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:21px 0;font-size:clamp(16px,1.4vw,19px);letter-spacing:-.022em;font-weight:480}.faq svg{flex:none;color:var(--muted);transition:transform .2s}.faq details[open] svg{transform:rotate(45deg);color:var(--lime)}.faq p{padding:0 36px 22px 0;line-height:1.7}.faq summary:hover{color:var(--lime)}
+@media(max-width:800px){.faq{display:block}.faq h2{margin-bottom:24px}.stats{grid-template-columns:1fr 1fr}.community .actions{gap:8px}.community .btn{padding-inline:7px;font-size:13px}}
+.faq a,.tp-install p a{text-decoration:underline;text-underline-offset:3px}
+.tp-final{content-visibility:auto;contain-intrinsic-size:auto 600px}
